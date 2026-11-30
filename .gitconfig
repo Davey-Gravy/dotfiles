@@ -7,3 +7,7 @@
 [user]
 	email = drcole@wpi.edu
 	name = Davis Cole
+[includeIf "hasconfig:remote.*.url:https://github.com/coolsimsoftware/**"]
+	path = ~/.gitconfig-coolsim
+[includeIf "hasconfig:remote.*.url:git@github.com:coolsimsoftware/**"]
+	path = ~/.gitconfig-coolsim
